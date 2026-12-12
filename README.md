@@ -1,10 +1,10 @@
-# AULA F75 RGB pour macOS
+# AULA F75 RGB for macOS
 
-Contrôle des LED du F75 standard en USB filaire (`258A:010C`). Utilise un câble USB de données et place le sélecteur au milieu. Ferme les autres outils RGB avant de lancer le CLI.
+Control the LEDs on the standard AULA F75 over wired USB (`258A:010C`). Use a USB data cable and set the keyboard’s mode switch to the middle position. Close any other RGB tools before running the CLI.
 
 ## CLI
 
-Compile avec Swift et le SDK macOS. Le mode écran utilise ScreenCaptureKit.
+Build with Swift and the macOS SDK. Screen mode uses ScreenCaptureKit.
 
 ```sh
 swiftc -O F75RGB.swift -o f75-rgb
@@ -17,10 +17,10 @@ swiftc -O F75RGB.swift -o f75-rgb
 ./f75-rgb screen
 ```
 
-Les effets durent jusqu’à **Ctrl+C**, ou jusqu’à la fin de la durée passée à `--seconds`. Le mode `screen` répartit les couleurs de l’écran principal sur les rangées de touches. macOS peut demander l’autorisation d’enregistrer l’écran. Le CLI calcule les couleurs en mémoire, sans sauvegarder ni transmettre les images.
+Effects run until you press **Ctrl+C** or the time set with `--seconds` expires. The `screen` command maps colors from the entire primary display across the keyboard’s rows. macOS may ask for screen recording permission. The CLI processes frames in memory and never saves or sends them.
 
-## Extension Monkeytype
+## Monkeytype extension
 
-[L’extension Chrome](monkeytype-f75-rgb/README.md) éclaire en rouge la prochaine touche à taper sur une disposition QWERTY US. Elle utilise WebHID et demande de sélectionner le F75 dans Chrome.
+The [Chrome extension](monkeytype-f75-rgb/README.md) lights up the next key to type in red on a US QWERTY layout. It uses WebHID and prompts you to select your F75 in Chrome.
 
-[Référence du protocole RGB USB et des index LED](https://github.com/ibrokhimel/aula-f75-effects)
+[USB RGB protocol and LED index reference](https://github.com/ibrokhimel/aula-f75-effects)

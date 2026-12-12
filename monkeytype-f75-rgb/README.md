@@ -1,17 +1,17 @@
 # Monkeytype · AULA F75 RGB
 
-L’extension allume en rouge la prochaine touche à taper sur le clavier physique. Les autres touches restent faiblement éclairées. Pour une majuscule ou un symbole du clavier américain, elle allume aussi Maj gauche.
+The extension lights up the next key to type in red on your physical keyboard. The other keys stay dimly lit. It also lights up Left Shift when you need to type an uppercase letter or a shifted symbol on a US keyboard.
 
-## Installation dans Chrome
+## Install in Chrome
 
-1. Décompresse l’archive si tu l’as téléchargée.
-2. Ouvre `chrome://extensions` et active **Mode développeur**.
-3. Clique sur **Charger l’extension non empaquetée** et sélectionne le dossier `monkeytype-f75-rgb` qui contient `manifest.json`.
-4. Branche le F75 avec un câble USB de données et place le sélecteur au milieu. Ferme le configurateur AULA et arrête le CLI RGB si tu les utilises.
-5. Ouvre ou recharge [Monkeytype](https://monkeytype.com/). En bas à droite, clique sur **Connecter le F75 RGB**, choisis **Gaming Keyboard** ou **AULA F75**, puis clique dans le test.
+1. Extract the archive if you downloaded one.
+2. Open `chrome://extensions` and turn on **Developer mode**.
+3. Click **Load unpacked** and select the `monkeytype-f75-rgb` folder containing `manifest.json`.
+4. Connect your F75 with a USB data cable and set the keyboard’s mode switch to the middle position. Close the AULA configurator and stop the RGB CLI if either is running.
+5. Open or reload [Monkeytype](https://monkeytype.com/). Click **Connecter le F75 RGB** in the bottom-right corner, choose **Gaming Keyboard** or **AULA F75**, then click inside the typing test.
 
-Le bouton **F75 RGB connecté · arrêter** ferme la connexion. Le mode direct s’arrête lorsque le test perd le focus et reprend quand tu cliques de nouveau dans le test. Il revient alors au profil du clavier dès que la surbrillance cesse.
+Click **F75 RGB connecté · arrêter** to disconnect. When the typing test loses focus, the keyboard returns to its usual profile. The highlight resumes when you click back into the test.
 
-Cette version cible le F75 standard USB `258A:010C` avec disposition physique QWERTY US. Essaie un test anglais pour commencer. Les caractères absents de cette disposition, comme les lettres accentuées, gardent le fond sans surbrillance. L’extension lit la lettre suivante affichée sur Monkeytype et communique localement avec le clavier via WebHID.
+This version supports the standard wired F75 (`258A:010C`) with a physical US QWERTY layout. Start with an English test. Characters outside that layout, such as accented letters, leave the keyboard dimly lit. The extension reads the next character displayed on Monkeytype and communicates with the keyboard locally over WebHID.
 
-[Protocole RGB et index des LED](https://github.com/ibrokhimel/aula-f75-effects)
+[RGB protocol and LED index reference](https://github.com/ibrokhimel/aula-f75-effects)
