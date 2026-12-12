@@ -1,0 +1,9 @@
+/f75-rgb
+.DS_Store
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+*.zip

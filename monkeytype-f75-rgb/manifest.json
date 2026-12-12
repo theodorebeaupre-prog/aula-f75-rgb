@@ -1,0 +1,10 @@
+{
+  "manifest_version": 3,
+  "name": "Monkeytype · AULA F75 RGB",
+  "version": "1.0.1",
+  "description": "Éclaire en rouge la prochaine touche à taper sur un AULA F75 USB.",
+  "content_scripts": [{
+    "matches": ["https://monkeytype.com/*"],
+    "js": ["f75.js", "monkeytype.js"]
+  }]
+}
